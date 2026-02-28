@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean There, Done That - Coffee Shop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #8B4513;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #FFD700;
+        }
+
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 2rem;
+            border-radius: 10px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background-color: #FFD700;
+            color: #333;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #FFA500;
+        }
+
+        section {
+            padding: 4rem 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about {
+            background-color: white;
+            text-align: center;
+        }
+
+        .menu {
+            background-color: #f9f9f9;
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .menu-item {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .menu-item h3 {
+            color: #8B4513;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                margin-top: 10px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .menu-items {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* NIV Selections Table Styles */
+        .niv-selections {
+            margin-top: 2rem;
+        }
+
+        .niv-selections table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .niv-selections th, .niv-selections td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .niv-selections th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Bean There, Done That</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Bean There, Done That</h1>
+            <p>Your cozy corner for the finest coffee and pastries</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>At Bean There, Done That, we're passionate about serving the best coffee in town. Our beans are sourced from the finest farms around the world, and our baristas are experts in crafting the perfect cup. Whether you're starting your day or taking a break, we're here to make it special.</p>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                <h3>Espresso</h3>
+                <p>A bold and rich shot of pure coffee goodness.</p>
+                <p><strong>$3.50</strong></p>
+            </div>
+            <div class="menu-item">
+                <h3>Cappuccino</h3>
+                <p>Steamed milk topped with a layer of foam and espresso.</p>
+                <p><strong>$4.50</strong></p>
+            </div>
+            <div class="menu-item">
+                <h3>Latte</h3>
+                <p>Smooth espresso with steamed milk and a touch of foam.</p>
+                <p><strong>$4.00</strong></p>
+            </div>
+            <div class="menu-item">
+                <h3>Croissant</h3>
+                <p>Flaky, buttery pastry perfect with your coffee.</p>
+                <p><strong>$2.50</strong></p>
+            </div>
+            <div class="menu-item">
+                <h3>Muffin</h3>
+                <p>Freshly baked muffins in various flavors.</p>
+                <p><strong>$3.00</strong></p>
+            </div>
+            <div class="menu-item">
+                <h3>Cookie</h3>
+                <p>Chewy chocolate chip cookies baked daily.</p>
+                <p><strong>$2.00</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Visit us at 123 Coffee Street, Brew City</p>
+        <p>Call: (555) 123-4567</p>
+        <p>Email: info@beanthreedonethat.com</p>
+        <p>Open daily from 7 AM to 7 PM</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Bean There, Done That. All rights reserved.</p>
+    </footer>
+</body>
+</html>
